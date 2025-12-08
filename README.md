@@ -1,10 +1,10 @@
-# Taller Colaborativo Git – Proyecto de Secuencias Numéricas
- 
 # INTEGRANTES DEL EQUIPO:
  Wencer Antonio Medina Moya,
  Yusbeily Remolina,
  Sharik Reynoso
-  
+
+# Taller Colaborativo Git – Proyecto de Secuencias Numéricas
+   
 Este proyecto fue desarrollado como parte del taller colaborativo de Git.  
 El objetivo principal es practicar ramas, commits, pull requests y trabajo colaborativo.
 
